@@ -11,14 +11,23 @@
   --white-color: #fff;
 }
 body {
-  background-image:linear-gradient(red,orange,yellow);
+  background-image: linear-gradient(red, orange, yellow);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-
 #screen {
   background-color: antiquewhite;
- height: 30%;
- width: 50%;
+  width: 60%;
+  max-width: 350px;
+  height: 50vh;
+  min-height: 300px;
+  border-radius: 15px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+  padding: 15px;
 }
+
 nav {
   width: 100%;
   display: flex;
